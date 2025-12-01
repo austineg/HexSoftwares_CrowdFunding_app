@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crowdfunding App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Crowdfunding App</h1>
+  </header>
+
+  <main>
+    <section id="create-project">
+      <h2>Create a Project</h2>
+      <input type="text" id="title" placeholder="Project Title">
+      <textarea id="description" placeholder="Project Description"></textarea>
+      <input type="number" id="goal" placeholder="Funding Goal">
+      <button id="create-btn">Create Project</button>
+    </section>
+
+    <section id="projects-list">
+      <h2>Projects</h2>
+      <div id="projects-container"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
